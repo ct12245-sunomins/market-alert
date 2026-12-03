@@ -1,5 +1,5 @@
 {
-  "vix20": false,
+  "vix20": true,
   "vix30": false,
   "us10y": true,
   "us30y": true,
@@ -17,5 +17,5 @@
   "sox_drop": false,
   "rut_drop": false,
   "kre_drop": false,
-  "btc_drop": false
+  "btc_drop": true
 }
